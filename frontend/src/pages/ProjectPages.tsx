@@ -270,6 +270,7 @@ export function ProjectRoutePage({ projectCategory, projectSlug }: { projectCate
             <p className="pixel-rpg-note">The game runs entirely on the RetroGames.cc servers inside a cross-origin iframe; this site only embeds it. Availability, loading speed, ads, emulator controls, and save slots belong to that host, and it may refuse embedding or change the page without notice. If the frame stays blank, open the game page directly instead: <a href="https://www.retrogames.cc/46739-pokemon-quetzal-english-alpha8v2.html" target="_blank" rel="noreferrer">retrogames.cc/46739-pokemon-quetzal-english-alpha8v2.html ↗</a></p>
             <div className="pixel-rpg-links">
               <span>PLAY LOCALLY</span>
+              <a href="https://vimm.net/vault/" target="_blank" rel="noreferrer">Vimm's Vault ↗</a>
               <a href="https://mgba.io/" target="_blank" rel="noreferrer">mGBA — GBA emulator ↗</a>
               <a href="https://archive.org/details/pokemon-emerald-usa-europe" target="_blank" rel="noreferrer">Pokémon Emerald (USA/Europe) on archive.org ↗</a>
               <a href="https://pokemonquetzal.app/" target="_blank" rel="noreferrer">Pokémon Quetzal official site ↗</a>

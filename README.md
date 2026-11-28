@@ -8,7 +8,7 @@ A responsive multi-page portfolio built with **React + TypeScript**, **Java 21 /
 - `/software`, `/hardware`, `/finance`, `/healthcare`, `/art`, `/about` — category pages and résumé page.
 - `/software/task-to-do`, `/software/ai-reference`, `/software/edge-ai`, `/software/api-observability`, `/software/sweng-interview` — Software projects.
 - `/hardware/arduino-alvik`, `/hardware/embedded` — Hardware projects.
-- `/finance/sp500-heatmap`, `/finance/indices-tracker`, `/finance/calculator` — Finance projects.
+- `/finance/sp500-heatmap`, `/finance/indices-tracker`, `/finance/calculator`, `/finance/reference` — Finance projects.
 - `/healthcare/care-team`, `/healthcare/health-insights`, `/healthcare/medication-planner`, `/healthcare/eve-chemo`, `/healthcare/queue-eve-ivs`, `/healthcare/baxter-ivp-exp` — Healthcare projects.
 - `/art/terminal-art`, `/art/creative-toolkit`, `/art/effects-patterns`, `/art/pixel-rpg` — Art projects.
 - Project slots have explicit routes and render the shared placeholder detail page until project content is added.
@@ -20,9 +20,10 @@ A responsive multi-page portfolio built with **React + TypeScript**, **Java 21 /
 - `/about` — editable résumé template; use Print / Save PDF to export.
 - `/art/creative-toolkit` — red-themed Art reference page linking PICO-8, PuzzleScript, the Twine Cookbook, Twine 2 docs, Bitsy docs, Lospec, and LibreSprite (external links open in a new tab).
 - `/art/effects-patterns` — red-themed Art reference page linking The Ladybug browser effects studio and Book of Shapes (external links open in a new tab).
+- `/finance/reference` — lime-themed Finance reference page linking the SEC's official Search Filings page for EDGAR company searches, full-text filing search, and related tools (external links open in a new tab).
 - `/art/pixel-rpg` — playable in-page embed of Pokemon Quetzal (English, Alpha 8v2) in a 600 x 450 cross-origin iframe served by RetroGames.cc. The game, ads, controls, and saves belong to that third-party host, which controls availability and may refuse embedding.
 
-The weather rail shows current conditions for Las Vegas, Palo Alto, San Francisco, Seattle, Dallas, Miami, Dededo, and Baguio City. Each tile includes Fahrenheit/Celsius readings and a local clock with timezone abbreviation and UTC offset.
+The weather rail shows current conditions for Las Vegas, San Jose, Seattle, Dallas, Miami, Dededo, and Baguio City. Each tile includes Fahrenheit/Celsius readings and a local clock with timezone abbreviation and UTC offset.
 
 The homepage's “Built with purpose” section links to AI Reference, Queue Eve IVs, and About, and includes a marked JPEG image slot beside the hero headline.
 
@@ -47,7 +48,8 @@ The repository includes a GitHub Actions workflow that builds the frontend and d
 From the project root, with Docker Engine or Desktop and the Compose plugin installed:
 
 ```bash
-docker compose up --build
+docker compose up --build -d
+docker compose down
 ```
 
 Open **http://localhost:3000**. Nginx serves the React app with history fallback for direct navigation to nested routes and proxies `/api` to Spring Boot; MySQL stores the configured weather cities.
@@ -63,5 +65,5 @@ If the API is unavailable during UI-only preview, the weather rail falls back to
 
 ## Existing API
 
-- `GET /api/weather/cities` — current weather for Las Vegas, Palo Alto, San Francisco, Seattle, Dallas, Miami, Dededo, and Baguio City.
+- `GET /api/weather/cities` — current weather for Las Vegas, San Jose, Seattle, Dallas, Miami, Dededo, and Baguio City.
 - `GET /api/health` — health check.

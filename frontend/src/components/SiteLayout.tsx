@@ -8,8 +8,7 @@ import MusicPlayer from './MusicPlayer';
 
 const locations: { slug: string; name: string; timeZone: string; timeZoneCode?: string; showCelsius?: boolean }[] = [
   { slug: 'las-vegas', name: 'Las Vegas NV', timeZone: 'America/Los_Angeles' },
-  { slug: 'palo-alto', name: 'Palo Alto CA', timeZone: 'America/Los_Angeles' },
-  { slug: 'san-francisco', name: 'San Francisco CA', timeZone: 'America/Los_Angeles' },
+  { slug: 'san-jose', name: 'San Jose CA', timeZone: 'America/Los_Angeles', timeZoneCode: 'PST' },
   { slug: 'seattle', name: 'Seattle WA', timeZone: 'America/Los_Angeles' },
   { slug: 'dallas', name: 'Dallas/FW TX', timeZone: 'America/Chicago' },
   { slug: 'miami', name: 'Miami FL', timeZone: 'America/New_York' },

@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Activity, BrainCircuit, Calculator, ChartNoAxesCombined, CircuitBoard, ClipboardList, Cpu, Gamepad2, Joystick, MessagesSquare, Pill, Shapes, Terminal } from 'lucide-react';
+import { Activity, BrainCircuit, Calculator, ChartNoAxesCombined, CircuitBoard, ClipboardList, Cpu, Gamepad2, Joystick, Landmark, MessagesSquare, Pill, Shapes, Terminal } from 'lucide-react';
 
 export type CategoryKey = 'software' | 'hardware' | 'finance' | 'healthcare' | 'art';
 export type ProjectStatus = 'concept' | 'demo' | 'tool' | 'playable';
@@ -51,6 +51,7 @@ export const categories: Record<CategoryKey, PortfolioCategory> = {
       { slug: 'sp500-heatmap', title: 'S&P 500 Heatmap', kicker: 'MARKET VISUALIZATION', description: 'Explore a treemap-style market view. The current color tiles are illustrative demo content, not live returns.', route: '/finance/sp500-heatmap', icon: ChartNoAxesCombined, tags: ['S&P 500', 'Heatmap'], status: 'demo' },
       { slug: 'indices-tracker', title: 'Indices Tracker', kicker: 'INDEX OVERVIEW', description: 'A dedicated screen for SPX, DJIA, IXIC, and RUT, ready for a live quote feed.', route: '/finance/indices-tracker', icon: Activity, tags: ['SPX', 'DJIA', 'IXIC', 'RUT'], status: 'demo' },
       { slug: 'calculator', title: 'Pay Calculators', kicker: 'COMPENSATION TOOLS', description: 'Estimate salary take-home from an editable tax rate, or build a 2026 U.S. military paycheck from basic pay, duty-station BAH, BAS, and state residence tax.', route: '/finance/calculator', icon: Calculator, tags: ['Gross → Net', 'Military Pay', 'BAH', 'BAS'], status: 'tool' },
+      { slug: 'reference', title: 'Finance Reference', kicker: 'FINANCE / OFFICIAL REFERENCES', description: 'A curated shelf of official finance links, starting with the SEC’s Search Filings page for researching public companies and filings in EDGAR.', route: '/finance/reference', icon: Landmark, tags: ['SEC filings', 'EDGAR'], status: 'tool' },
     ],
   },
   healthcare: {

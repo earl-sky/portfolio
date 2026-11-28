@@ -12,7 +12,7 @@ const projects: { icon: LucideIcon; art: string; charset: MatrixCharset; artLabe
 ];
 
 const experience = [
-  { period: 'CURRENT', role: 'Software Engineering Student', organization: 'Western Governors University', detail: 'Bachelor of Science in Software Engineering (Java), completion date: Nov 2026.' },
+  { period: 'CURRENT', role: 'Software Engineering Student', organization: 'Western Governors University', detail: 'Bachelor of Science in Software Engineering (Java), completion date: Jan 2027.' },
   { period: '2022–2025', role: 'Inpatient Pharmacy Technician', organization: 'Seattle Veterans Affairs Hospital', detail: 'Evening-shift inpatient pharmacy technician.' },
   { period: 'EDUCATION', role: 'Education / Independent Work', organization: 'Western Governors University · Community College of the Air Force', detail: 'BS Software Engineering (Java) 2026 · AAS Pharmacy Technology, 2017 · Front End Web Development WGU Certificate · AWS Certified Cloud Practitioner · ITIL Foundation · CompTIA Project+ · Series 65 (in progress).' },
 ];
@@ -200,40 +200,21 @@ function HeroTitle() {
   );
 }
 
-function TerminalCard() {
-  return (
-    <div className="terminal-card" aria-label="Docker Compose startup output">
-      <div className="terminal-topline"><span className="terminal-dots" aria-hidden="true"><i /><i /><i /></span><span>WEATHERLINE / LOCAL</span><span>JAVA 21</span></div>
-      <div className="terminal-body">
-        <p className="terminal-comment">$ docker compose up --build</p>
-        <p><span className="terminal-green">✓</span> mysql <span className="terminal-muted">healthy</span></p>
-        <p><span className="terminal-green">✓</span> weatherline-api <span className="terminal-muted">listening :8080</span></p>
-        <p><span className="terminal-green">✓</span> frontend <span className="terminal-muted">serving :3000</span></p>
-        <div className="terminal-divider" />
-        <p className="terminal-comment">$ curl /api/weather/cities</p>
-        <p><span className="terminal-cyan">200 OK</span> <span className="terminal-muted">· 8 cities · live forecast</span></p>
-        <p className="terminal-caret" aria-hidden="true">▌</p>
-      </div>
-    </div>
-  );
-}
-
 export default function HomePage() {
   return (
     <main>
       <section className="hero-section" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span className="status-dot" /> SOFTWARE ENGINEER STUDENT <span className="eyebrow-divider">/</span> FULL STACK (OPEN FOR WORK)</p>
-          <HeroTitle />
+          <div className="hero-headline-row">
+            <figure className="hero-image-holder">
+              <img className="hero-image-photo" src={heroPortrait} alt="Anime-style portrait with sunglasses against a red backdrop" />
+            </figure>
+            <HeroTitle />
+          </div>
           <p className="hero-summary">The misfits, the rebels. The troublemakers. The round pegs in the square holes. The ones who see things differently. They’re not fond of rules. You can quote them, disagree with them, glorify or vilify them. About the only thing you can’t do is ignore them. Because they change things. They push the human race forward. And while some may see them as the crazy ones, we see genius. Because the ones who are crazy enough to think that they can change the world, are the ones who do. - Steve Jobs</p>
-          <p className="hero-stack">React · TypeScript · Java Spring Boot · MySQL · Docker · Git · Python</p>
+          <p className="hero-stack">React · TypeScript · Java Spring Boot · MySQL · Docker · Git · Python · HTML · CSS · JavaScript · Kotlin</p>
           <div className="hero-actions"><Link className="button-primary" to="/software">EXPLORE SOFTWARE <span aria-hidden="true">↘</span></Link><Link className="button-text" to="/about">RÉSUMÉ <span aria-hidden="true">→</span></Link></div>
-        </div>
-        <div className="hero-visuals">
-          <figure className="hero-image-holder">
-            <img className="hero-image-photo" src={heroPortrait} alt="Anime-style portrait with sunglasses against a red backdrop" />
-          </figure>
-          <TerminalCard />
         </div>
       </section>
 
@@ -268,7 +249,7 @@ export default function HomePage() {
         <div className="timeline">{experience.map((item) => <article className="timeline-row" key={item.period}><p className="timeline-date">{item.period}</p><div className="timeline-copy"><h3>{item.role}</h3><p className="timeline-org">{item.organization}</p><p className="timeline-detail">{item.detail}</p></div><span className="timeline-arrow" aria-hidden="true">↗</span></article>)}</div>
       </section>
 
-      <section className="contact-band"><span className="contact-dot" /><p>Open to building something thoughtful together.</p><Link className="contact-placeholder" to="/about">Résumé →</Link></section>
+      <section className="contact-band" />
     </main>
   );
 }

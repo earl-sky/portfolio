@@ -45,8 +45,7 @@ type OpenMeteoResponse = {
 
 const cities = [
   { slug: 'las-vegas', name: 'Las Vegas', region: 'Nevada', latitude: 36.1699, longitude: -115.1398 },
-  { slug: 'san-francisco', name: 'San Francisco', region: 'California', latitude: 37.7749, longitude: -122.4194 },
-  { slug: 'palo-alto', name: 'Palo Alto', region: 'California', latitude: 37.4419, longitude: -122.143 },
+  { slug: 'san-jose', name: 'San Jose', region: 'California', latitude: 37.3382, longitude: -121.8863 },
   { slug: 'seattle', name: 'Seattle', region: 'Washington', latitude: 47.6062, longitude: -122.3321 },
   { slug: 'dallas', name: 'Dallas', region: 'Texas', latitude: 32.7767, longitude: -96.7970 },
   { slug: 'miami', name: 'Miami', region: 'Florida', latitude: 25.7617, longitude: -80.1918 },

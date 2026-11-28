@@ -12,6 +12,7 @@ const CategoryPage = lazy(() => import('./pages/CategoryPage'));
 const CreativeToolkitPage = lazy(() => import('./pages/CreativeToolkitPage'));
 const EffectsPatternsPage = lazy(() => import('./pages/EffectsPatternsPage'));
 const EveChemoPage = lazy(() => import('./pages/EveChemoPage'));
+const FinanceReferencePage = lazy(() => import('./pages/FinanceReferencePage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const QueueEveIVsPage = lazy(() => import('./pages/QueueEveIVsPage'));
 const FinanceCalculatorPage = lazy(() => import('./pages/ProjectPages').then((module) => ({ default: module.FinanceCalculatorPage })));
@@ -50,6 +51,7 @@ function RouteContent() {
           <Route path="/finance/sp500-heatmap" element={<SP500HeatmapPage />} />
           <Route path="/finance/indices-tracker" element={<IndicesTrackerPage />} />
           <Route path="/finance/calculator" element={<FinanceCalculatorPage />} />
+          <Route path="/finance/reference" element={<FinanceReferencePage />} />
 
           {/* Healthcare projects, in portfolio order */}
           <Route path="/healthcare/eve-chemo" element={<EveChemoPage />} />

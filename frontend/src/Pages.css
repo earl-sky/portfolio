@@ -171,12 +171,16 @@
 /* Purple theme for reference shelves inside Hardware pages (/hardware/arduino-alvik). */
 .category-hardware .reference-item a:hover { color: var(--purple); }
 .category-hardware .reference-item a:hover h3 svg { color: var(--purple); }
+/* Lime theme for reference shelves inside Finance pages (/finance/reference). */
+.category-finance .reference-item a:hover { color: var(--lime); }
+.category-finance .reference-item a:hover h3 svg { color: var(--lime); }
 /* Dedicated Art reference pages (/art/creative-toolkit, /art/effects-patterns):
    the description copy under each link reads two steps larger than the shared
    9px shelf default (9px -> 11px) so the longer blurbs stay comfortable. */
 .art-reference-page .reference-item > p { font-size: 11px; }
 .hardware-reference-page .reference-item > p { font-size: 11px; }
 .software-reference-page .reference-item > p { font-size: 11px; }
+.finance-reference-page .reference-item > p { font-size: 11px; }
 /* Cyan/teal theme for the SWEng Interview reference shelf headings. */
 .software-reference-page .reference-shelf-heading .section-kicker,
 .software-reference-page .reference-shelf-heading h2 { color: var(--teal); }

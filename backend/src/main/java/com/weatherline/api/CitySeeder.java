@@ -27,8 +27,7 @@ public class CitySeeder implements CommandLineRunner {
 
         for (City city : List.of(
             new City("las-vegas", "Las Vegas", "Nevada", 36.1699, -115.1398),
-            new City("san-francisco", "San Francisco", "California", 37.7749, -122.4194),
-            new City("palo-alto", "Palo Alto", "California", 37.4419, -122.1430),
+            new City("san-jose", "San Jose", "California", 37.3382, -121.8863),
             new City("seattle", "Seattle", "Washington", 47.6062, -122.3321),
             new City("dallas", "Dallas", "Texas", 32.7767, -96.7970),
             miami,
